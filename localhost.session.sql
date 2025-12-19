@@ -1,0 +1,1 @@
+EXEC sp_rename 'table_category.update_at',  'updated_at', 'COLUMN'
